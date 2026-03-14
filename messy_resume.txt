@@ -1,0 +1,28 @@
+
+    NAME: John Doe-Something    
+    CONTACT: john.doe@messymail.com | 123-456-7890
+    
+    EXPERIENCE SUMMARY:
+    I have worked in various places. 
+    (2020-2023) Senior Cloud Architect at TechNova Solutions. 
+    Here I managed AWS clusters. (Wait, I also worked at a coffee shop in 2019 for 6 months).
+    In 2018-2020, I was a Junior DevOps Engineer at DataStream. 
+    I spent a lot of time with Docker and Kubernetes. 
+    Skills: Python, Bash, AWS, Docker, Kubernetes, Java (learning), Terraform, Ansible.
+    
+    Before that, from 2016-2018, I was a Linux Administrator at ServerPro. 
+    Total experience is roughly 7+ years in IT.
+    I also know React because I built a hobby project.
+    I love hiking and SQL tuning.
+    
+    EDUCATION:
+    B.Tech in Computer Science (2012-2016)
+    GP: 3.8/4.0
+    
+    MORE SKILLS (buried here):
+    Prometheus, Grafana, Jenkins, Git, CI/CD pipelines.
+    I am looking for a Senior DevOps role.
+    
+    PROJECTS:
+    - Personal Portfolio: React, Netlify
+    - Home Lab: Proxmox, TrueNAS
